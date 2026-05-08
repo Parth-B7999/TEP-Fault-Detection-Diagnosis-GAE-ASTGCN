@@ -1,0 +1,38 @@
+# Core
+numpy>=1.21
+pandas>=1.3
+scipy>=1.7
+matplotlib>=3.4
+seaborn>=0.11
+
+# PyTorch — pin to 1.12.1 with CUDA 11.6 (API used by torch-geometric-temporal 0.54)
+# pip install torch==1.12.1+cu116 torchvision==0.13.1+cu116 --extra-index-url https://download.pytorch.org/whl/cu116
+# For CPU-only: pip install torch==1.12.1 torchvision==0.13.1
+torch==1.12.1
+
+# PyTorch Geometric — pin to version compatible with torch 1.12.1
+# pip install torch-scatter torch-sparse torch-cluster torch-spline-conv torch-geometric \
+#   -f https://data.pyg.org/whl/torch-1.12.1+cu116.html
+torch-geometric==2.1.0
+
+# torch-geometric-temporal — pin to 0.54.0 (API changed in 0.55+)
+torch-geometric-temporal==0.54.0
+
+# TensorFlow / Keras (for AE, LSTM, 1DCNN baselines) — 2.9 matches original environment
+tensorflow==2.9.0
+keras==2.9.0
+
+# XGBoost baseline
+xgboost>=1.6
+
+# Sklearn utilities
+scikit-learn>=1.0
+
+# R data reader (for .RData files in notebook 01)
+pyreadr>=0.4
+
+# Logging / tracking
+tensorboardX>=2.5
+
+# Metrics
+torchmetrics>=0.9
